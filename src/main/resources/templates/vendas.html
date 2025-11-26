@@ -1,0 +1,9 @@
+<h1>Vendas Realizadas</h1>
+<table border="1">
+<tr><th>ID</th><th>Data</th><th>Total</th></tr>
+<tr th:each="v : ${vendas}">
+<td th:text="${v.id}"></td>
+<td th:text="${v.data}"></td>
+<td th:text="${v.total}"></td>
+</tr>
+</table>

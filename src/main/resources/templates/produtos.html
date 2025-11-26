@@ -1,0 +1,10 @@
+<h1>Produtos</h1>
+<table border="1">
+<tr><th>ID</th><th>Nome</th><th>Preço</th><th>Estoque</th></tr>
+<tr th:each="p : ${produtos}">
+<td th:text="${p.id}"></td>
+<td th:text="${p.nome}"></td>
+<td th:text="${p.preco}"></td>
+<td th:text="${p.estoque}"></td>
+</tr>
+</table>
